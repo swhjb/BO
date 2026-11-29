@@ -13,7 +13,13 @@
       "timeout": 10
     },
 
-
+    {
+      "name": "🚀裤佬",
+      "type": 0,
+      "timeout": 10,
+      "url": "https://iptv.445569.xyz/live.m3u",
+      "ua": "okhttp/5.3.2"
+    },
 
 
     {
