@@ -7,6 +7,13 @@
       "ua": "okhttp",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
     },
+  {
+      "name": "🐬华视界",
+      "type": 0,
+      "timeout": 10,
+      "ua": "okhttp",
+      "url": "http://gc.gt.tc/o/i/hsj.txt"
+    },
     {
       "name": "🐬CATVOD",
       "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
