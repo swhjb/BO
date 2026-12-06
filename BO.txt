@@ -4,14 +4,12 @@
       "name": "🐬易发源",
       "type": 0,
       "timeout": 10,
-      "ua": "okhttp",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
     },
   {
       "name": "🐬华视界",
       "type": 0,
       "timeout": 10,
-      "ua": "okhttp",
       "url": "http://gc.gt.tc/o/i/hsj.txt"
     },
     {
