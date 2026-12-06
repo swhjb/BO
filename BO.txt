@@ -1,7 +1,12 @@
 {
   "lives": [
-    {"name": "🐬易发源","type": 0,"timeout": 10,"url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"},
-  {
+    {
+      "name": "🐬易发源",
+      "type": 0,
+      "timeout": 10,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+    },
+    {
       "name": "🐬华视界",
       "type": 0,
       "timeout": 10,
@@ -12,7 +17,6 @@
       "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
       "timeout": 10
     },
-
     {
       "name": "🚀裤佬",
       "type": 0,
@@ -20,8 +24,6 @@
       "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "okhttp/5.3.2"
     },
-
-
     {
       "name": "🐬肥羊直播",
       "url": "https://live.ottiptv.cc/iptv.m3u?userid=895642917&sign=6102d99131e6fccf4085964aa73e017dce6d0405546832c5a7464f7c26e8c792b1bfb7176171ba90696cb726d74e33c1f3ec7781dd30c5a6be699500a911714f2f5448278b88&auth_token=7bd68f589dd57be44397cae6e387d1a2",
@@ -151,12 +153,11 @@
       "ua": "okhttp",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
     },
-   {
+    {
       "name": "🐬港台（翻）",
       "url": ".https://hrtv.118138.xyz/tv_proxy.m3u",
       "timeout": 10
     },
-
     {
       "name": "🐬jackTV (梯子)",
       "type": 0,
