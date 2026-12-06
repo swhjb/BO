@@ -1,11 +1,6 @@
 {
   "lives": [
-    {
-      "name": "🐬易发源",
-      "type": 0,
-      "timeout": 10,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
-    },
+    {"name": "🐬易发源","type": 0,"timeout": 10,"url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"},
   {
       "name": "🐬华视界",
       "type": 0,
