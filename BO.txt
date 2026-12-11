@@ -12,6 +12,13 @@
       "timeout": 10
     },
     {
+      "name": "🐬测试",
+      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
+      "timeout": 10
+    },
+
+
+    {
       "name": "🚀裤佬",
       "type": 0,
       "timeout": 10,
