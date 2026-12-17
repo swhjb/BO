@@ -16,7 +16,13 @@
       "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
       "timeout": 10
     },
-
+    {
+      "name": "🐬测试2",
+      "type": 0,
+      "timeout": 10,
+      "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
+      "ua": "okhttp/5.3.2"
+    },
 
     {
       "name": "🚀裤佬",
@@ -147,6 +153,12 @@
       "playerType": 2,
       "ua": "okhttp",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
+    },
+    {
+      "name": "🐬肥羊直播",
+      "url": "https://live.ottiptv.cc/iptv.m3u?userid=895642917&sign=6102d99131e6fccf4085964aa73e017dce6d0405546832c5a7464f7c26e8c792b1bfb7176171ba90696cb726d74e33c1f3ec7781dd30c5a6be699500a911714f2f5448278b88&auth_token=7bd68f589dd57be44397cae6e387d1a2",
+      "timeout": 10,
+      "ua": "okHttp/Mod-1.5.0.0"
     },
     {
       "name": "🐬港台（翻）",
