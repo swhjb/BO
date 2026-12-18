@@ -4,21 +4,25 @@
       "name": "🐬易发源",
       "type": 0,
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
     },
     {
       "name": "🐬CATVOD",
       "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 10
     },
     {
       "name": "华视界",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 30
     },
     {
       "name": "🐬测试",
       "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 10
     },
     {
@@ -26,6 +30,7 @@
       "type": 0,
       "timeout": 10,
       "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
     },
 
@@ -34,6 +39,7 @@
       "type": 0,
       "timeout": 10,
       "url": "https://iptv.445569.xyz/live.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
     },
     {
@@ -41,6 +47,7 @@
       "url": "https://tv.cctv.com/live/",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/swhjb/BO/refs/heads/main/live-python/live/cctv.py",
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/swhjb/BO/refs/heads/main/live-python/live/cctv.json",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 20
     },
     {
@@ -57,12 +64,14 @@
       "url": "https://api.itouchtv.cn/liveservice/v7/tvCategoryList?pageSize=100&pageNumber=1",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/swhjb/BO/refs/heads/main/live-python/live/gdtv.py",
       "timeZone": "Asia/Shanghai",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 20
     },
     {
       "name": "华视界（央视）",
       "url": "https://huashijie.tv/index.php/live/show.html",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/swhjb/BO/refs/heads/main/live-python/live/huashijie.py",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 30
     },
     {
@@ -70,6 +79,7 @@
       "type": 0,
       "ua": "okhttp/5.3.2",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/sese.txt"
     },
     {
@@ -84,6 +94,7 @@
       "type": 0,
       "ua": "okhttp/5.3.2",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://www.52top.com.cn:678/downloads/migu.txt"
     },
     {
@@ -91,6 +102,7 @@
       "type": 0,
       "ua": "okhttp/5.3.2",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     },
     {
@@ -98,6 +110,7 @@
       "type": 0,
       "ua": "okhttp",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://github.com/buhanzhe/webSourceM3U8/releases/latest/download/webview.txt"
     },
     {
@@ -105,6 +118,7 @@
       "type": 0,
       "timeout": 10,
       "url": "https://iptv.445569.xyz/live.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
     },
     {
@@ -112,6 +126,7 @@
       "type": 0,
       "timeout": 10,
       "url": "https://lytvs.top/py/custom_lives.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
     },
     {
@@ -119,6 +134,7 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp/5.3.2",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://47.120.41.246:8025/vip/jar/zb.php"
     },
     {
@@ -126,6 +142,7 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp/5.3.2",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://develop202.github.io/migu_video/interface.txt"
     },
     {
@@ -134,6 +151,7 @@
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/suale.txt",
       "ua": "okhttp/5.3.2",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "playerType": 2
     },
     {
@@ -141,6 +159,7 @@
       "type": 0,
       "ua": "okhttp/5.3.2",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/bhmb.m3u"
     },
     {
@@ -148,12 +167,14 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp/5.3.2",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/%E5%85%A8%E7%90%83%E7%9B%B4%E6%92%AD.m3u"
     },
     {
       "name": "🦋 Kimentanm",
       "type": 0,
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "playerType": 2
     },
@@ -163,17 +184,20 @@
       "timeout": 10,
       "playerType": 2,
       "ua": "okhttp",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
     },
     {
       "name": "🐬肥羊直播",
       "url": "https://live.ottiptv.cc/iptv.m3u?userid=895642917&sign=6102d99131e6fccf4085964aa73e017dce6d0405546832c5a7464f7c26e8c792b1bfb7176171ba90696cb726d74e33c1f3ec7781dd30c5a6be699500a911714f2f5448278b88&auth_token=7bd68f589dd57be44397cae6e387d1a2",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okHttp/Mod-1.5.0.0"
     },
     {
       "name": "🐬港台（翻）",
       "url": ".https://hrtv.118138.xyz/tv_proxy.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 10
     },
     {
@@ -181,6 +205,7 @@
       "type": 0,
       "ua": "okhttp",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://php.946985.filegear-sg.me/jackTV.m3u"
     },
     {
@@ -188,6 +213,7 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://iptv.yang-1989.eu.org/m3u/Gather.m3u"
     },
     {
@@ -202,6 +228,7 @@
       "type": 0,
       "ua": "okhttp",
       "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://tv123.vvvv.ee/tv.m3u"
     },
     {
@@ -209,6 +236,7 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp/5.3.2",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://files.catbox.moe/h3mb5a.txt"
     },
     {
@@ -216,6 +244,7 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://xtvantsc.xyz/新加坡.m3u"
     },
     {
@@ -223,6 +252,7 @@
       "type": 0,
       "timeout": 10,
       "ua": "okhttp",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://xtvantsc.xyz/4gtv.txt"
     }
   ],
