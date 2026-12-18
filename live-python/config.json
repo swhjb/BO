@@ -3,7 +3,7 @@
     {
       "name": "央視頻",
       "url": "https://capi.yangshipin.cn/api/oms/pc/navigation/home_top_nav",
-      "api": "./live/yangshipin.py",
+      "api": "./live/yangshipin.js",
       "ext": "./live/yangshipin.json",
       "epg": "https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz",
       "timeZone": "Asia/Shanghai",
@@ -22,19 +22,11 @@
       "api": "./live/gdtv.py",
       "timeZone": "Asia/Shanghai",
       "timeout": 30
-    }
-  ],
-  "sites": [
+    },
     {
-      "key": "直播",
-      "name": "直播",
-      "type": 3,
-      "api": "./vod/game_live.py",
-      "lang": "zh-CN",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 0,
+      "name": "華視界",
+      "url": "https://huashijie.tv/index.php/live/show.html",
+      "api": "./live/huashijie.py",
       "timeout": 30
     }
   ]
