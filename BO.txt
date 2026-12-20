@@ -25,6 +25,14 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 10
     },
+     {
+      "name": "🐬测试3",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "timeout": 30
+    },
+
+    
     {
       "name": "🐬测试2",
       "type": 0,
