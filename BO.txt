@@ -9,6 +9,13 @@
       "playerType": 2
     },
         {
+      "name": "🐬iptv 直播",
+      "type": 0,
+      "ua": "okhttp/5.3.2",
+      "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "url": "https
+        {
       "name": "🐬裤佬",
       "type": 0,
       "timeout": 10,
@@ -35,11 +42,10 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 30
     },
-
     
     {
       "name": "🐬测试1",
-      "type": 0,
+      "type": 0,。
       "timeout": 10,
       "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
@@ -85,13 +91,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://www.52top.com.cn:678/downloads/migu.txt"
     },
-    {
-      "name": "🐬iptv 直播",
-      "type": 0,
-      "ua": "okhttp/5.3.2",
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
+://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     },
     {
       "name": "🐬网页源",
@@ -111,39 +111,6 @@
       "ua": "okhttp/5.3.2"
     },
     {
-      "name": "🐬央卫TV",
-      "type": 0,
-      "timeout": 10,
-      "ua": "okhttp/5.3.2",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "http://47.120.41.246:8025/vip/jar/zb.php"
-    },
-    {
-      "name": "🐬咪咕",
-      "type": 0,
-      "timeout": 10,
-      "ua": "okhttp/5.3.2",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://develop202.github.io/migu_video/interface.txt"
-    },
-    {
-      "name": "🐬锋云直播",
-      "type": 3,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/suale.txt",
-      "ua": "okhttp/5.3.2",
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "playerType": 2
-    },
-    {
-      "name": "🐬薄荷直播",
-      "type": 0,
-      "ua": "okhttp/5.3.2",
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/bhmb.m3u"
-    },
-    {
       "name": "🐬全球直播",
       "type": 0,
       "timeout": 10,
@@ -151,15 +118,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/%E5%85%A8%E7%90%83%E7%9B%B4%E6%92%AD.m3u"
     },
-    {
-      "name": "🐬综合直播 ",
-      "type": 0,
-      "timeout": 10,
-      "playerType": 2,
-      "ua": "okhttp",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit"
-    },
+
     {
       "name": "🐬肥羊直播",
       "url": "https://live.ottiptv.cc/iptv.m3u?userid=895642917&sign=6102d99131e6fccf4085964aa73e017dce6d0405546832c5a7464f7c26e8c792b1bfb7176171ba90696cb726d74e33c1f3ec7781dd30c5a6be699500a911714f2f5448278b88&auth_token=7bd68f589dd57be44397cae6e387d1a2",
