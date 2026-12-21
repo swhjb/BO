@@ -14,7 +14,9 @@
       "ua": "okhttp/5.3.2",
       "timeout": 10,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https
+      "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
+    },
+    
         {
       "name": "🐬裤佬",
       "type": 0,
@@ -91,8 +93,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://www.52top.com.cn:678/downloads/migu.txt"
     },
-://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
-    },
+
     {
       "name": "🐬网页源",
       "type": 0,
