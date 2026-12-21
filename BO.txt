@@ -31,7 +31,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
     },
-    {/
+    {
       "name": "🐬CATVOD",
       "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
