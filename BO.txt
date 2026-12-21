@@ -3,14 +3,14 @@
    {
       "name": "🐬易发源",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
     },
     {
       "name": "🐬国内台+回看",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "playerType": 2
@@ -18,7 +18,7 @@
   {
       "name": "🐬裤佬",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "url": "https://iptv.445569.xyz/live.m3u",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
@@ -27,14 +27,14 @@
       "name": "🐬CATVOD",
       "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "timeout": 10
+      "timeout": 20
     },
   
             {
       "name": "🐬iptv 直播",
       "type": 0,
       "ua": "okhttp/5.3.2",
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     },
@@ -51,7 +51,7 @@
     {
       "name": "🐬测试1",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
@@ -92,7 +92,7 @@
       "name": "🐬咪咕直播",
       "type": 0,
       "ua": "okhttp/5.3.2",
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://www.52top.com.cn:678/downloads/migu.txt"
     },
@@ -101,7 +101,7 @@
       "name": "🐬网页源",
       "type": 0,
       "ua": "okhttp",
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://github.com/buhanzhe/webSourceM3U8/releases/latest/download/webview.txt"
     },
@@ -109,7 +109,7 @@
     {
       "name": "🐬蝴蝶影视",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "url": "https://lytvs.top/py/custom_lives.m3u",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
@@ -117,37 +117,31 @@
     {
       "name": "🐬全球直播",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "ua": "okhttp/5.3.2",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/%E5%85%A8%E7%90%83%E7%9B%B4%E6%92%AD.m3u"
     },
 
-    {
-      "name": "🐬肥羊直播",
-      "url": "https://live.ottiptv.cc/iptv.m3u?userid=895642917&sign=6102d99131e6fccf4085964aa73e017dce6d0405546832c5a7464f7c26e8c792b1bfb7176171ba90696cb726d74e33c1f3ec7781dd30c5a6be699500a911714f2f5448278b88&auth_token=7bd68f589dd57be44397cae6e387d1a2",
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "ua": "okHttp/Mod-1.5.0.0"
-    },
+
     {
       "name": "🐬港台（翻）",
       "url": ".https://hrtv.118138.xyz/tv_proxy.m3u",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "timeout": 10
+      "timeout": 20
     },
     {
       "name": "🐬jackTV (梯子)",
       "type": 0,
       "ua": "okhttp",
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://php.946985.filegear-sg.me/jackTV.m3u"
     },
     {
       "name": "🐬Gather(翻)",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "ua": "okhttp",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://iptv.yang-1989.eu.org/m3u/Gather.m3u"
@@ -156,21 +150,21 @@
       "name": "🐬Mytv (翻)",
       "type": 0,
       "ua": "okhttp",
-      "timeout": 10,
+      "timeout": 20,
       "url": "https://cdn.qd.je/live.m3u"
     },
     {
       "name": "🐬港奥台国际（翻）",
       "type": 0,
       "ua": "okhttp",
-      "timeout": 10,
+      "timeout": 20,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://tv123.vvvv.ee/tv.m3u"
     },
     {
       "name": "🐬juli（翻）",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "ua": "okhttp/5.3.2",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://files.catbox.moe/h3mb5a.txt"
@@ -178,19 +172,12 @@
     {
       "name": "🐬新加坡(梯子)",
       "type": 0,
-      "timeout": 10,
+      "timeout": 20,
       "ua": "okhttp",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "http://xtvantsc.xyz/新加坡.m3u"
-    },
-    {
-      "name": "🐬4GTV怡淳酒店(梯子台湾节点)720p",
-      "type": 0,
-      "timeout": 10,
-      "ua": "okhttp",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "http://xtvantsc.xyz/4gtv.txt"
     }
+
   ],
   "sites": [
     {
