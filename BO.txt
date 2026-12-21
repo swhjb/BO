@@ -1,6 +1,20 @@
 {
   "lives": [
   {
+      "name": "🐬裤佬",
+      "type": 0,
+      "timeout": 10,
+      "url": "https://iptv.445569.xyz/live.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "ua": "okhttp/5.3.2"
+    },
+  {
+      "name": "🐬CATVOD",
+      "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "timeout": 10
+    },
+  {
       "name": "🐬国内台+回看",
       "type": 0,
       "timeout": 10,
@@ -16,14 +30,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     },
-        {
-      "name": "🐬裤佬",
-      "type": 0,
-      "timeout": 10,
-      "url": "https://iptv.445569.xyz/live.m3u",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "ua": "okhttp/5.3.2"
-    },
+        
     {
       "name": "🐬易发源",
       "type": 0,
@@ -31,12 +38,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
     },
-    {
-      "name": "🐬CATVOD",
-      "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "timeout": 10
-    },
+    
      {
       "name": "🐬测试",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
