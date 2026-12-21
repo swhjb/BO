@@ -14,7 +14,7 @@
       "ua": "okhttp/5.3.2",
       "timeout": 10,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
+      "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
     },
     
         {
@@ -30,7 +30,7 @@
       "type": 0,
       "timeout": 10,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
     },
     {
       "name": "🐬CATVOD",
