@@ -1,5 +1,20 @@
 {
   "lives": [
+   {
+      "name": "🐬易发源",
+      "type": 0,
+      "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+    },
+    {
+      "name": "🐬国内台+回看",
+      "type": 0,
+      "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2
+    },
   {
       "name": "🐬裤佬",
       "type": 0,
@@ -14,14 +29,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "timeout": 10
     },
-  {
-      "name": "🐬国内台+回看",
-      "type": 0,
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
-    },
+  
             {
       "name": "🐬iptv 直播",
       "type": 0,
@@ -31,13 +39,7 @@
       "url": "https://wget.la/https://raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     },
         
-    {
-      "name": "🐬易发源",
-      "type": 0,
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
-    },
+   
     
      {
       "name": "🐬测试",
