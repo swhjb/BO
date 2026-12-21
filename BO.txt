@@ -1,5 +1,13 @@
 {
   "lives": [
+  {
+      "name": "🐬国内台+回看",
+      "type": 0,
+      "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2
+    },
     {
       "name": "🐬易发源",
       "type": 0,
@@ -165,14 +173,6 @@
       "ua": "okhttp/5.3.2",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/%E5%85%A8%E7%90%83%E7%9B%B4%E6%92%AD.m3u"
-    },
-    {
-      "name": "🐬Kimentanm",
-      "type": 0,
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
     },
     {
       "name": "🐬综合直播 ",
