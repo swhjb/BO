@@ -1,5 +1,14 @@
 {
   "lives": [
+
+      {
+      "name": "🐬118138",
+      "type": 0,
+      "timeout": 20,
+      "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "ua": "okhttp/5.3.2"
+    },
    {
       "name": "🐬易发源",
       "type": 0,
@@ -48,14 +57,7 @@
       "timeout": 30
     },
     
-    {
-      "name": "🐬118138",
-      "type": 0,
-      "timeout": 20,
-      "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "ua": "okhttp/5.3.2"
-    },
+
     {
       "name": "🐬央视官网",
       "url": "https://tv.cctv.com/live/",
