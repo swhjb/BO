@@ -49,7 +49,7 @@
     },
     
     {
-      "name": "🐬测试1",
+      "name": "🐬118138",
       "type": 0,
       "timeout": 20,
       "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
