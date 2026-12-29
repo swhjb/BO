@@ -6,8 +6,8 @@
       "type": 0,
       "timeout": 20,
       "url": "http://cdn5.163189.xyz/live.m3u",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "ua": "okhttp/5.3.2"
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz"
+    
     },
    {
       "name": "🐬易发源",
