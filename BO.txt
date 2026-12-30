@@ -1,12 +1,6 @@
 {
   "lives": [
-   {
-      "name": "🐬线⑥",
-      "type": 0,
-      "timeout": 10,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://www.iyouhun.com/tv/zb"
-    },
+
        {
       "name": "🐬易发源",
       "type": 0,
@@ -17,10 +11,16 @@
 {
       "name": "🐬MYTV",
       "type": 0,
-      "timeout": 20,
+      "timeout": 00,
       "url": "http://cdn5.163189.xyz/live.m3u",
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz"
     
+    },
+      {
+      "name": "🐬CATVOD",
+      "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "timeout": 10
     },
 
     {
@@ -39,11 +39,13 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
       "ua": "okhttp/5.3.2"
     },
-  {
-      "name": "🐬CATVOD",
-      "url": "https://live.catvod.com/playlist.m3u?tk=69ca3f46c1906920e75f2d0a08583f4b",
+
+       {
+      "name": "🐬线⑥",
+      "type": 0,
+      "timeout": 10,
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "timeout": 20
+      "url": "https://www.iyouhun.com/tv/zb"
     },
   
             {
