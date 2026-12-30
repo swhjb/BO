@@ -6,6 +6,14 @@
       "url": "https://www.饭太硬.cc/tv"
     },
     {
+      "name": "🐬记忆",
+      "url": "https://cnb.cool/cineyore/tvbox/-/git/raw/main/api.json"
+    },
+    {
+      "name": "🐬小布",
+      "url": "https://132130.xyz/bd"
+    },
+    {
       "name": "🐬唐三",
       "url": "https://9280.kstore.vip/aiwex.json"
     },
