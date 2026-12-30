@@ -1,6 +1,12 @@
 {
   "lives": [
-
+   {
+      "name": "🐬易发源",
+      "type": 0,
+      "timeout": 20,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+    },
 {
       "name": "🐬MYTV",
       "type": 0,
@@ -9,13 +15,7 @@
       "epg": "http://epg.51zmt.top:8000/e1.xml.gz"
     
     },
-   {
-      "name": "🐬易发源",
-      "type": 0,
-      "timeout": 20,
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
-    },
+
     {
       "name": "🐬国内台+回看",
       "type": 0,
