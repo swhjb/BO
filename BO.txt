@@ -1,6 +1,13 @@
 {
   "lives": [
    {
+      "name": "🐬线⑥",
+      "type": 0,
+      "timeout": 10,
+      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+      "url": "https://www.iyouhun.com/tv/zb"
+    },
+       {
       "name": "🐬易发源",
       "type": 0,
       "timeout": 20,
