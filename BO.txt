@@ -125,6 +125,14 @@
     "epg": "http://epg.51zmt.top:8000/e1.xml.gz"
   },
   {
+    "name": "🐬益力多",
+    "type": 0,
+    "ua": "okhttp",
+    "timeout": 20,
+    "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
+    "url": "https://iptv.yang-1989.xyz/playlist.m3u"
+  },
+  {
     "name": "🐬测试",
     "url": "https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit",
     "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
@@ -136,14 +144,7 @@
     "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
     "timeout": 20
   },
-  {
-    "name": "🐬jackTV (梯子)",
-    "type": 0,
-    "ua": "okhttp",
-    "timeout": 20,
-    "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-    "url": "https://php.946985.filegear-sg.me/jackTV.m3u"
-  },
+
   {
     "name": "🐬Gather(翻)",
     "type": 0,
@@ -176,12 +177,12 @@
     "url": "https://files.catbox.moe/h3mb5a.txt"
   },
   {
-    "name": "🐬新加坡(梯子)",
+    "name": "🐬IPTV研究所",
     "type": 0,
     "timeout": 20,
     "ua": "okhttp",
     "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-    "url": "http://xtvantsc.xyz/新加坡.m3u"
+    "url": "https://iptv.852851.xyz/sub/ebMaVCuF6lTu/playlist.m3u"
   }],
   
   "sites": [{
