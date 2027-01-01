@@ -175,14 +175,7 @@
     "ua": "okhttp/5.3.2",
     "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
     "url": "https://files.catbox.moe/h3mb5a.txt"
-  },
-  {
-    "name": "🐬IPTV研究所",
-    "type": 0,
-    "timeout": 20,
-    "ua": "okhttp",
-    "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-    "url": "https://iptv.852851.xyz/sub/ebMaVCuF6lTu/playlist.m3u"
+
   }],
   
   "sites": [{
