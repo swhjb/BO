@@ -101,12 +101,6 @@
       "timeout": 30
     },
     {
-      "name": "🐬港台（翻）",
-      "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
-      "epg": "http://epg.51zmt.top:8000/e1.xml.gz",
-      "timeout": 20
-    },
-    {
       "name": "🐬益力多(翻)",
       "type": 0,
       "ua": "okhttp",
